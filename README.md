@@ -29,4 +29,4 @@ I'm a Python backend developer building with Python, FastAPI, SQLAlchemy, and Po
 
 ## Contact
 
-[GitHub: @Hash-Noone](https://github.com/Hash-Noone) · [LinkedIn](https://www.linkedin.com/in/osas-ikpe/) · [ikpeosas@gmail.com](mailto:ikpeosas@gmail.com)
+[GitHub: @Hash-Noone](https://github.com/Hash-Noone) · [LinkedIn](https://www.linkedin.com/in/osas-ikpe/) · [ikpeosas@gmail.com](mailto:ikpeosas@gmail.com) · [WhatsApp: +2349032022318](https://wa.me/2349032022318)
