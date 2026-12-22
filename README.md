@@ -1,5 +1,7 @@
 # Ikpe Moses Agiga
 
+**Aspiring AI Engineer | Python Developer | Backend Developer**
+
 I'm a Python backend developer building with Python, FastAPI, SQLAlchemy, and PostgreSQL. I also build web apps with JavaScript, TypeScript, React, and Node.js. I'm exploring data structures and algorithms, REST API design, and applied AI, particularly retrieval-augmented generation (RAG).
 
 ## Featured Projects
@@ -27,4 +29,4 @@ I'm a Python backend developer building with Python, FastAPI, SQLAlchemy, and Po
 
 ## Contact
 
-[GitHub: @Hash-Noone](https://github.com/Hash-Noone) · [ikpeosas@gmail.com](mailto:ikpeosas@gmail.com)
+[GitHub: @Hash-Noone](https://github.com/Hash-Noone) · [LinkedIn](https://www.linkedin.com/in/osas-ikpe/) · [ikpeosas@gmail.com](mailto:ikpeosas@gmail.com)
